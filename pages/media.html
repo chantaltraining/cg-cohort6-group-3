@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media</title>
+
+    <link rel="stylesheet" href="../assets/libraries/lightbox2-master/dist/css/lightbox.min.css">
+
+    <!-- Line below is the Main CSS style link -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+
+</head>
+
+<body>
+    <!-- Page Navigation -->
+    <header class="top-nav"> <!--This line is the main container for this section-->
+        <div class="nav-head"> <!--This line is the wrapper container-->
+            <div class="nav-col">
+                <div class="logo"> <!--This line is added with the class to style the logo in CSS-->
+                    <a href="../index.html"><img src="../assets/images/skeen.png" alt="Logo"></a>
+                </div>
+                <nav class="navigation"> <!--This line is added to style the navigation links in CSS-->
+                    <ul class="links">
+                        <li><a href="../index.html">HOME</a></li>
+                        <li><a href="./media.html">SHOP</a></li>
+                        <li><a href="./contact.html">CONTACT</a></li>
+                        <li><a href="#">BLOG</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="cart"> <!--This div is added to be able to style this cart area seperately from the navigation links
+                but still allows it be in the same line as the navigation links on the webpage-->
+                <div class="add-cart"><a href="./media.html">ADD TO CART</a></div>
+                <img src="../assets/images/cart-icon.png" alt="shopping cart">
+            </div>
+        </div>         
+    </header>
+
+    <main>    
+            <!--Section 1 - Media Section-->
+        <div class="media-page"> <!--The container for the media section and all images uses lightbox in javascript for an interactive image gallery-->
+            <h1>Meet The Skeen</h1> <!--Heading for the media section-->
+            <p>WE'RE HERE TO MAKE DAILY ROUTINES BETTER FOR YOUR BODY AND BETTER FOR OUR 
+                PLANET - BECAUSE SMALL CHANGE CAN MAKE A BIG IMPACT.</p>
+
+            <div class="lightbox-wrapper"> <!--This wrapper is added to group all the images in one container-->
+                <figure class="captions-prices-long"> <!--The class was added here to group the differnt sizes of the images together-->
+                    <a href="../assets/images/hemp-seed.png" data-lightbox="product" data-title="GREAT FACE OIL">
+                    <img src="../assets/images/hemp-seed.png" alt="Hemp Seed Oil"></a>
+                    <figcaption> <!--figcaption added to add the description and price of each product on the webpage-->
+                        <p class="caption">GREAT FACE OIL</p>
+                        <span class="price">$88.00</span>
+                        <img src="../assets/images/Star-rating.png" alt="Star Rating" class="rating">
+                    </figcaption>
+                </figure>
+
+                <div class="sides"> <!--This class allowed for the images in it to be stacked vertically-->
+                    <figure class="captions-prices-wider">
+                        <a href="../assets/images/everdrop.png" data-lightbox="product" data-title="BODY POWER">
+                        <img src="../assets/images/everdrop.png" alt="BODY POWER" ></a>
+                        <figcaption>
+                            <p class="caption">BODY POWER</p>
+                            <span class="price">$50.00</span>
+                            <img src="../assets/images/Star-rating.png" alt="Star Rating" class="rating">
+                        </figcaption>
+                    </figure>
+
+                    <figure class="captions-prices-wider">
+                        <a href="../assets/images/facecream.png" data-lightbox="product" data-title="FACE CREAM">
+                        <img src="../assets/images/facecream.png" alt="Face Cream" ></a>
+                        <figcaption>
+                            <p class="caption">FACE CREAM</p>
+                            <span class="price">$78.00</span>
+                            <img src="../assets/images/Star-rating.png" alt="Star Rating" class="rating">
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="sides">
+                    <figure class="captions-prices-wider">
+                        <a href="../assets/images/hair-oil.png" data-lightbox="product" data-title="HAIR OIL">
+                        <img src="../assets/images/hair-oil.png" alt="Hair Oil" ></a>
+                        <figcaption>
+                            <p class="caption">HAIR OIL</p>
+                            <span class="price">$50.00</span>
+                            <img src="../assets/images/Star-rating.png" alt="Star Rating" class="rating">
+                        </figcaption>
+                    </figure>
+
+                    <figure class="captions-prices-wider">
+                        <a href="../assets/images/face-cream.png" data-lightbox="product" data-title="FACE CREAM">
+                        <img src="../assets/images/face-cream.png" alt="Face Cream" ></a>
+                        <figcaption>
+                            <p class="caption">FACE CREAM</p>
+                            <span class="price">$80.00</span>
+                            <img src="../assets/images/Star-rating.png" alt="Star Rating" class="rating">
+                        </figcaption>
+                    </figure>
+                </div>
+                
+                <figure class="captions-prices-long"> <!--This class was also added to style this group of images together-->
+                    <a href="../assets/images/hair-gel.png" data-lightbox="product" data-title="HAIR GEL">
+                    <img src="../assets/images/hair-gel.png" alt="Hair Gel" ></a>
+                    <figcaption>
+                        <p class="caption">HAIR GEL</p>
+                        <span class="price">$78.00</span>
+                        <img src="../assets/images/Star-rating.png" alt="Star Rating" class="rating">
+                    </figcaption>
+                </figure>
+
+                <figure class="captions-prices-bottom"> <!--This image was added to a different class as it needed to be styled differently in css-->
+                    <a href="../assets/images/prmr.png" data-lightbox="product" data-title="GREAT FACE CREAM">
+                    <img src="../assets/images/prmr.png" alt="Great Face Cream" ></a>
+                    <figcaption>
+                        <p class="caption">GREAT FACE CREAM</p>
+                        <span class="price">$108.00</span>
+                        <img src="../assets/images/Star-rating.png" alt="Star Rating" class="rating">
+                    </figcaption>
+                </figure>            
+            </div>
+        </div> <!--End of the Media section-->  
+        
+        <div class="numbers"> <!--The load more and number section is used to complete the layout of this section-->
+            <a href="#" class="load-more">LOAD MORE</a>
+            <div class="page-numbers">
+                <p class="active">1</p>
+                <p>2</p>
+                <p>3</p>
+                <p>4</p>
+                <p>5</p>
+            </div>
+        </div>
+
+        <!-- Section 2 - Hello -->
+         <!-- The entire section below is a promotional banner in which the user can also click on the arrow -->
+        <section class="hello">
+            <h2 class="header-one">Hey. Hi. Hello</h2>
+            <p class="header-two">WE'RE SKEEN YOUR SKIN PROTECTOR</p>
+            <div class="appoint-box">
+                <p class="make">MAKE</p>
+                <p class="appoint">APPOINT</p>
+                <div class="header-three">
+                    <p class="ment">MENT</p>
+                    <div class="arrow">
+                        <a href="../pages/contact.html"><img src="../assets/images/round-arrow.png" alt="arrow"></a>
+                    </div>
+                </div>
+            </div>          
+        </section>
+    </main> <!--End of main content-->
+
+    <!-- End of Page - Footer -->
+     <footer class="page-end"> <!--This line is the container div for this section-->
+        <div class="logo-end"> <!--This line is the logo container to add the link to the homepage and style it in CSS-->
+            <a href="../index.html"><img src="../assets/images/bottom-logo.png" alt="Logo"></a>
+        </div>
+        <div class="media-links"> <!--This is the container for the footer links-->
+            <div class="social-media"> <!--This line is used as the social media links which will open up in a new page-->
+                <h3>FOLLOW US</h3>
+                <ul>
+                    <!-- Below are all social medi links that will open up in a new page  -->
+                    <li><a href="https://www.instagram.com/?hl=en" target="_blank">INSTAGRAM</a></li>
+                    <li><a href="https://www.youtube.com/" target="_blank">YOUTUBE</a></li>
+                    <li><a href="https://www.facebook.com/" target="_blank">FACEBOOK</a></li>
+                </ul> 
+            </div>
+
+            <!--The start of the page navigation links to navigate between the different pages on the webpage-->
+            <div class="navigations">
+                    <ul class="end-links">
+                        <li><a href="../index.html">HOME</a></li>
+                        <li><a href="./media.html">SHOP</a></li>
+                        <li><a href="./contact.html">CONTACT</a></li>
+                        <li><a href="#">BLOG</a></li>
+                    </ul>
+            </div>
+        </div>
+        <p>&copy; 2026 Skeen. All rights reserved.</p>
+    </footer> <!--This concludes the content of the page-->
+
+    <!-- Line below is query dependency-->
+    <script src="../assets/libraries/jquery/jquery.js"></script>
+
+    <!-- Line Below is the slick plugin -->
+    <script src="../assets/libraries/slick/slick.min.js"></script>
+
+    <!-- Line below is the lightbox plugin -->
+    <script src="../assets/libraries/lightbox2-master/dist/js/lightbox.min.js"></script>
+    
+     <!-- Link below is the link plugin for the contact form -->
+    <script src="../assets/libraries/jquery-validation-1.22.1/dist/jquery.validate.js"></script>
+    
+    <!-- Jquery ui library for the FAQ accordion and datepicker-->
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.js"></script>
+      
+    <!-- Line below JS script link -->
+    <script src="../assets/js/script.js"></script>
+
+</body>
+</html>    

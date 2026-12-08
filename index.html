@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <!-- Lines below are the link for the plugin to handle the slider -->
+    <link rel="stylesheet" href="./assets/libraries/slick/slick.css">
+    <link rel="stylesheet" href="./assets/libraries/slick/slick-theme.css">
+
+    <!-- Line below is the Main CSS style link -->
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+
+<body>
+    <!-- Page Navigation -->
+    <header class="top-nav"> <!--This line is the main container for this section-->
+        <div class="nav-head"> <!--This line is the wrapper container-->
+            <div class="nav-col">
+                <div class="logo"> <!--This line is added with the class to style the logo in CSS-->
+                    <a href="./index.html"><img src="./assets/images/skeen.png" alt="Logo"></a>
+                </div>
+                <nav class="navigation"> <!--This line is added to style the navigation links in CSS-->
+                    <ul class="links">
+                        <li><a href="./index.html">HOME</a></li>
+                        <li><a href="./pages/media.html">SHOP</a></li>
+                        <li><a href="./pages/contact.html">CONTACT</a></li>
+                        <li><a href="#">BLOG</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="cart"> <!--This div is added to be able to style this cart area seperately from the navigation links
+                but still allows it be in the same line as the navigation links on the webpage-->
+                <div class="add-cart"><a href="./pages/media.html">ADD TO CART</a></div>
+                <img src="./assets/images/cart-icon.png" alt="shopping icon">
+            </div>
+        </div>         
+    </header>
+
+    <main>
+        <!-- Page Search bar -->
+        <section class="search"> <!--This section is used to add and style the search bar and adding the magnify glass image beside it-->
+            <div class="search-button">
+                <img src="./assets/images/Magnify.png" alt="Magnify glass"> 
+                <p>Search</p>
+            </div>
+        </section>
+
+        <!-- Section 1 - Hero Section -->
+        <!-- Below is the start to Section one which is the hero section and class hero is the main container for the section -->
+        <section class="hero">
+            <div class="title">
+                <div class="hero-one"> 
+                    <h1>The New </h1>
+                </div>
+                    <!-- Hero one and two is added in 2 seperate divs so it can be styled individually in CSS -->
+                <div class="hero-two">
+                    <p>Skin Care</p>
+                </div>
+            </div>    
+
+            <div class="hero-container">
+                <!-- This hero-container is used to group the 3 different images and its content and reviews link-->
+                <div class="male-one">
+                    <img src="./assets/images/left-image.png" alt="male 1">
+                    <img class="bottom-star" src="./assets/images/Star-1.png" alt="star 1">
+                </div>
+                <div class="male-two">
+                    <img class="star-img" src="./assets/images/Star-3.png" alt="star 3">
+                    <div class="word-box">
+                        <p>Essentials</p>
+                    </div>
+                    <img class="center-img" src="./assets/images/hero-image.png" alt="male 2">
+                </div>
+
+                <div class="male-three">
+                    <img class="top-star" src="./assets/images/Star-2.png" alt="star 2">
+                    <a href="#">WATCH REVIEWS</a>
+                    <img src="./assets/images/right-image.png" alt="male 3">
+                </div>
+            </div>
+            
+            <div class="shop"> <!--The ellipse is added with a link to the media page which allows the user to browse the products and see its prices-->
+                <img class="ellipse6" src="./assets/images/Ellipse-6.png" alt="ellipse 6">
+                <img class="ellipse8" src="./assets/images/Ellipse-8.png" alt="ellipse 8"> 
+                <a class="button" href="./pages/media.html">SHOP NOW</a>
+            </div> 
+        </section>
+
+        <!-- Section 2 - Flowers -->
+         <!-- The entire flowers section is a decorative section -->
+        <section class="flowers">
+            <div class="sunflowers">
+                <div class="flower-box">
+                    <div class="sunflowers-one">
+                        <img  class="flower-one" src="./assets/images/pngwing-5.png" alt="sunflower 1">
+                        <img class="flower-two" src="./assets/images/pngwing-4.png" alt="sunflower 2">
+                    </div>                
+                    <img class="flower-three" src="./assets/images/pngwing-3.png" alt="sunflower 3">       
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 3 - The products -->
+         <!-- This section includes a a small glipmse of the products sold, it is wrapped inside of the products container
+          and smaller sections within in to style in css seperately -->
+        <section class="products">
+            <div class="products-head">
+                <h2>Best Selling <br>Product</h2> <!--The br was added in the h2 to force the word product onto the next line-->
+                <p>YOUR DAILY MORNING COFFEE. DEPENDABLE AND INTENTIONAL ESSENTIALS WHEN YOU'RE CRAVING YOUR GO-TO'S FOR HEALTH SKIN.</p>
+            </div>
+            
+            <div class="product-images"> <!--product images are placed inside its own div to be styled differently from the h2 and p -->
+                <div class="product-images-one">
+                    <img src="./assets/images/product-one.png" alt="product 1">
+                    <img src="./assets/images/product-two.png" alt="product 2">
+                </div>
+                <img src="./assets/images/product-three.png" alt="product 3">
+            </div>
+        </section>
+        
+        <!-- Section 4 - The council -->
+         <!-- The below section includes the brand mission on one side of the page and a picture carousel on the other  -->
+        <section class="council">
+            <div class="column-text">
+                <div class="flower-branch">
+                    <img src="./assets/images/flower-1.png" alt="flower branch">
+                </div>
+                <h2>The Council <br>Has Spoken</h2> <!--The br was added to force the words onto the next line as the heading of this section-->
+                <p>We are here to make daily routines better for your body and better for our planet - because 
+                small change can make a big impact. Through our membership, we will be supporting the skin cancer foundation's 
+                work which provides the tools * education you need to prevent.</p>
+                <a href="#">LEARN MORE</a>
+
+                <div class="shop">
+                    <img class="ellipse6" src="./assets/images/Ellipse-6.png" alt="ellipse 6">
+                    <img class="ellipse8" src="./assets/images/Ellipse-8.png" alt="ellipse 8"> 
+                    <a class="button" href="./pages/media.html">SHOP NOW</a>
+                </div> 
+            </div>
+
+            <!--The carousel section added on the right side of the brand mission with images -->
+            <div class="product-carousel">
+                <div><img src="./assets/images/image1.png" alt="Product view 1"></div>
+                <div><img src="./assets/images/image1.png" alt="Product view 2"></div>
+                <div><img src="./assets/images/image1.png" alt="Product view 3"></div>
+            </div>
+        </section>
+
+        <!-- Section 5 - Hello -->
+         <!-- The entire section below is a promotional banner in which the user can also click on the arrow -->
+        <section class="hello">
+            <h2 class="header-one">Hey. Hi. Hello</h2>
+            <p class="header-two">WE'RE SKEEN YOUR SKIN PROTECTOR</p>
+            <div class="appoint-box">
+                <p class="make">MAKE</p>
+                <p class="appoint">APPOINT</p>
+                <div class="header-three">
+                    <p class="ment">MENT</p>
+                    <div class="arrow">
+                        <a href="./pages/contact.html"><img src="./assets/images/round-arrow.png" alt="arrow"></a>
+                    </div>
+                </div>
+            </div>          
+        </section>
+    </main>
+
+    <!-- End of Page - Footer -->
+    <footer class="page-end"> <!--This line is the container div for this section-->
+        <div class="logo-end"> <!--This line is the logo container to add the link to the homepage and style it in CSS-->
+            <a href="./index.html"><img src="./assets/images/bottom-logo.png" alt="Logo"></a>
+        </div>
+        <div class="media-links"> <!--This is the container for the footer links-->
+            <div class="social-media"> <!--This line is used as the social media links which will open up in a new page-->
+                <h3>FOLLOW US</h3>
+                <ul>
+                    <li><a href="https://www.instagram.com/?hl=en" target="_blank">INSTAGRAM</a></li>
+                    <li><a href="https://www.youtube.com/" target="_blank">YOUTUBE</a></li>
+                    <li><a href="https://www.facebook.com/" target="_blank">FACEBOOK</a></li>
+                </ul>
+            </div>
+
+            <!--The start of the page navigation links to navigate between the different pages on the webpage-->
+            <div class="navigations">
+                    <ul class="end-links">
+                        <li><a href="./index.html">HOME</a></li>
+                        <li><a href="./pages/media.html">SHOP</a></li>
+                        <li><a href="./pages/contact.html">CONTACT</a></li>
+                        <li><a href="#">BLOG</a></li>
+                    </ul>
+            </div>
+        </div>
+        <p>&copy; 2026 Skeen. All rights reserved.</p>
+    </footer> <!--This concludes the content of the page-->
+
+    <!-- Line below is the jquery dependency-->
+    <script src="./assets/libraries/jquery/jquery.js"></script>
+    <!-- Line below is the slick carousel plugin-->
+    <script src="./assets/libraries/slick/slick.min.js"></script>
+    <!--Line below is the lightbox plugin-->
+    <script src="./assets/libraries/lightbox2-master/dist/js/lightbox.min.js"></script>
+    <!-- Line below is the jquery validation plugin-->
+    <script src="./assets/libraries/jquery-validation-1.22.1/dist/jquery.validate.js"></script>
+    <!-- Line below JS script link -->
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>

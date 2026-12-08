@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+
+    <!--Line below provides the visual styling of the page-->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    
+    <!-- Line below is the Main CSS style link -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+
+</head>
+
+<body>
+    <!-- Page Navigation -->
+    <header class="top-nav"> <!--This line is the main container for this section-->
+        <div class="nav-head"> <!--This line is the wrapper container-->
+            <div class="nav-col">
+                <div class="logo"> <!--This line is added with the class to style the logo in CSS-->
+                    <a href="../index.html"><img src="../assets/images/skeen.png" alt="Logo"></a>
+                </div>
+                <nav class="navigation"> <!--This line is added to style the navigation links in CSS-->
+                    <ul class="links">
+                        <li><a href="../index.html">HOME</a></li>
+                        <li><a href="../pages/media.html">SHOP</a></li>
+                        <li><a href="../pages/contact.html">CONTACT</a></li>
+                        <li><a href="#">BLOG</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="cart"> <!--This div is added to be able to style this cart area seperately from the navigation links
+                but still allows it be in the same line as the navigation links on the webpage-->
+                <div class="add-cart"><a href="./media.html">ADD TO CART</a></div>
+                <img src="../assets/images/cart-icon.png" alt="Shopping cart">
+            </div>
+        </div>         
+    </header>
+
+    <main>
+        <!-- Section 1 - Contact Form -->
+        <section class="container"> <!--The form is wrapped in a container to allow for styling of the form and its contents in CSS-->
+            <h1>Get in Touch</h1> <!--The h1 is added as the header of the page-->
+
+            <form id="contact-form"> <!--This line is the start of the contact details form the users can complete-->
+
+                <h2>Please complete your details below:</h2>
+                
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter Your Name" required>
+                <br>
+
+                <label for="subject">Subject or Reason for contact</label>
+                <input type="text" id="subject"  name="subject" placeholder="Enter your reason for contact" required>
+                <br>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone"  name="phone" placeholder="Enter your phone number"  required>
+                <br>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"  name="email" placeholder="Enter your email" required>
+                <br>
+       
+                <button type="submit" class="button">Submit</button>
+            </form>
+        </section>
+
+        <!-- Section 2 - FAQ Section -->
+        <section class="faq"> <!--This line is the faq wrapper in which the faq will be styled in js and css-->
+            <h2>Frequently Asked Questions</h2>
+            <div id="accordion">
+                <div class="group">
+                    <h3>Is Skeen good for sensitive skin?</h3>
+                    <div>
+                        <p>Yes! All products are dermatologist tested and gentle for sensitive skin.</p>
+                    </div>
+                </div>
+                <div class="group">
+                    <h3>How long is delivery?</h3>
+                    <div>
+                        <p>2-4 working days in Cape Town, 3-5 days nationally.</p>
+                    </div>
+                </div>
+                <div class="group">
+                    <h3>Can I return a product?</h3>
+                    <div>
+                        <p>Yes, within 14 days if unopened.</p>
+                    </div>
+                </div>
+                <div class="group">
+                    <h3>Should I do a patch test before using a new product?</h3>
+                    <div>
+                        <p>Yes. We recommend applying a small amount behind your ear or on your inner forearm 24 hours before 
+                            full use, especially if you have sensitive skin or allergies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3 - Consulation Booking section -->
+        <section class="calendar"> <!--The below section is added so that the users can book the consultations through the calendar-->
+            <h2>Book Your Skin Consultation</h2>
+            <p>Date: <input type="text" id="datepicker"></p>
+        </section>
+
+        <!-- Section 4 - Social Media links -->
+        <section class="share-section"> <!--This section allows the users to visit the social media sites directly-->
+            <h3>Love Skeen? Share us with a friend</h3>
+            <div class="share-buttons">
+                <a href="https://whatsapp.com" target="_blank">WhatsApp</a>
+                <a href="https://facebook.com" target="_blank">Facebook</a>
+                <a href="https://twitter.com" target="_blank">X</a>
+            </div>
+        </section>
+
+        <!-- Section 5 - Hello -->
+         <!-- The entire section below is a promotional banner in which the user can also click on the arrow -->
+        <section class="hello">
+            <h2 class="header-one">Hey. Hi. Hello</h2>
+            <p class="header-two">WE'RE SKEEN YOUR SKIN PROTECTOR</p>
+            <div class="appoint-box">
+                <p class="make">MAKE</p>
+                <p class="appoint">APPOINT</p>
+                <div class="header-three">
+                    <p class="ment">MENT</p>
+                    <div class="arrow">
+                        <a href="contact.html"><img src="../assets/images/round-arrow.png" alt="arrow"></a>
+                    </div>
+                </div>
+            </div>          
+        </section>
+    </main>
+
+
+    <!-- End of Page - Footer -->
+    <footer class="page-end"> <!--This line is the container div for this section-->
+        <div class="logo-end"> <!--This line is the logo container to add the link to the homepage and style it in CSS-->
+            <a href="../index.html"><img src="../assets/images/bottom-logo.png" alt="Logo"></a>
+        </div>
+        <div class="media-links"> <!--This is the container for the footer links-->
+            <div class="social-media"> <!--This line is used as the social media links which will open up in a new page-->
+                <h3>FOLLOW US</h3>
+                <ul>
+                    <li><a href="https://www.instagram.com" target="_blank">INSTAGRAM</a></li>
+                    <li><a href="https://www.youtube.com" target="_blank">YOUTUBE</a></li>
+                    <li><a href="https://www.facebook.com" target="_blank">FACEBOOK</a></li>
+                </ul>
+            </div>
+
+            <!--The start of the page navigation links to navigate between the different pages on the webpage-->
+            <div class="navigations">
+                    <ul class="end-links">
+                        <li><a href="../index.html">HOME</a></li>
+                        <li><a href="../pages/media.html">SHOP</a></li>
+                        <li><a href="../pages/contact.html">CONTACT</a></li>
+                        <li><a href="#">BLOG</a></li>
+                    </ul>
+            </div>
+        </div>
+        <p>&copy; 2026 Skeen. All rights reserved.</p>
+    </footer> <!--This concludes the content of the page-->
+
+    <!-- Line below is query dependency-->
+    <script src="../assets/libraries/jquery/jquery.js"></script>
+
+    <!-- Line Below is the slick plugin -->
+    <script src="../assets/libraries/slick/slick.min.js"></script>
+
+    <!-- Line below is the lightbox plugin -->
+    <script src="../assets/libraries/lightbox2-master/dist/js/lightbox.min.js"></script>
+    
+     <!-- Link below is the link plugin for the contact form -->
+    <script src="../assets/libraries/jquery-validation-1.22.1/dist/jquery.validate.js"></script>
+    
+    <!-- Jquery ui library for the FAQ accordion and datepicker-->
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.js"></script>
+      
+    <!-- Line below JS script link -->
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
